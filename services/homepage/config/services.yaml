@@ -1,0 +1,73 @@
+- Infraestructura:
+    - Nginx Proxy Manager:
+        icon: nginx-proxy-manager.png
+        href: http://npm.homelab
+        description: Proxy inverso y certificados
+        server: local
+        container: local_proxy
+        widget:
+          type: npm
+          url: http://local_proxy:81
+          username: "{{HOMEPAGE_VAR_NPM_USER}}"
+          password: "{{HOMEPAGE_VAR_NPM_PASS}}"
+
+    - AdGuard Home:
+        icon: adguard-home.png
+        href: http://adguard.homelab
+        description: DNS y bloqueo de anuncios
+        server: local
+        container: adguardhome
+        widget:
+          type: adguard
+          url: http://adguardhome:80
+          username: "{{HOMEPAGE_VAR_ADGUARD_USER}}"
+          password: "{{HOMEPAGE_VAR_ADGUARD_PASS}}"
+
+    - Portainer:
+        icon: portainer.png
+        href: http://portainer.homelab
+        description: Contenedores y stacks
+        server: local
+        container: portainer
+        widget:
+          type: portainer
+          url: http://portainer:9000
+          env: 1
+          key: "{{HOMEPAGE_VAR_PORTAINER_KEY}}"
+
+    - Homepage:
+        icon: homepage.png
+        href: http://homepage.homelab
+        description: Este panel
+        server: local
+        container: homepage
+
+- Aplicaciones:
+    - mi-dinero:
+        icon: mdi-finance
+        href: http://mi-dinero.homelab
+        description: Producción (API en /api)
+        server: local
+        container: mi_dinero_app
+
+    - mi-dinero dev:
+        icon: mdi-finance
+        href: http://mi-dinero-dev.homelab
+        description: Desarrollo (Vite + node --watch)
+        server: local
+        container: mi_dinero_app_dev
+
+    - acopagro:
+        icon: mdi-cow
+        href: http://acopagro.homelab
+        description: Sistema de la cooperativa (arranque manual)
+        server: local
+        container: acopagro
+
+- Desarrollo:
+    - Mailpit:
+        icon: mdi-email-fast
+        href: http://mailpit.homelab
+        description: Buzón SMTP de desarrollo
+        server: local
+        container: mailpit

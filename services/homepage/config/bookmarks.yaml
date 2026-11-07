@@ -1,0 +1,7 @@
+- Documentación:
+    - Homepage docs:
+        - href: https://gethomepage.dev
+          description: Documentación oficial
+    - Repositorio homelab:
+        - href: https://github.com/ElderCulqui/local-development
+          description: Compose y configuración

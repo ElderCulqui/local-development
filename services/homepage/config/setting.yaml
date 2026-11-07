@@ -1,0 +1,20 @@
+title: Homelab nitro5
+description: Servicios del homelab
+language: es
+theme: dark
+color: slate
+headerStyle: boxed
+statusStyle: dot
+target: _blank
+disableIndexing: true
+
+layout:
+  Infraestructura:
+    style: row
+    columns: 4
+  Aplicaciones:
+    style: row
+    columns: 3
+  Desarrollo:
+    style: row
+    columns: 3
