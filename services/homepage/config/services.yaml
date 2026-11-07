@@ -32,7 +32,7 @@
         widget:
           type: portainer
           url: http://portainer:9000
-          env: 1
+          env: 3
           key: "{{HOMEPAGE_VAR_PORTAINER_KEY}}"
 
     - Homepage:
@@ -50,19 +50,19 @@
         server: local
         container: mi_dinero_app
 
-    - mi-dinero dev:
-        icon: mdi-finance
-        href: http://mi-dinero-dev.homelab
-        description: Desarrollo (Vite + node --watch)
-        server: local
-        container: mi_dinero_app_dev
+    # - mi-dinero dev:
+      #  icon: mdi-finance
+      #  href: http://mi-dinero-dev.homelab
+      #  description: Desarrollo (Vite + node --watch)
+      #  server: local
+      #  container: mi_dinero_app_dev
 
-    - acopagro:
-        icon: mdi-cow
-        href: http://acopagro.homelab
-        description: Sistema de la cooperativa (arranque manual)
-        server: local
-        container: acopagro
+    # - acopagro:
+      #  icon: mdi-cow
+      #  href: http://acopagro.homelab
+      #  description: Sistema de la cooperativa (arranque manual)
+      #  server: local
+      #  container: acopagro
 
 - Desarrollo:
     - Mailpit:
