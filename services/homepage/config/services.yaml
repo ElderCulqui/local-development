@@ -42,6 +42,24 @@
         server: local
         container: homepage
 
+    - SonarQube:
+        icon: sonarqube.png
+        href: http://sonar.homelab
+        description: Calidad de código
+        server: local
+        container: sonarqube
+        widget:
+          type: customapi
+          url: http://sonarqube:9000/api/system/status
+          headers:
+            Authorization: "Bearer {{HOMEPAGE_VAR_SONAR_TOKEN}}"
+          refreshInterval: 60000
+          mappings:
+            - field: status
+              label: Estado
+            - field: version
+              label: Versión
+
 - Aplicaciones:
     - mi-dinero:
         icon: mdi-finance
