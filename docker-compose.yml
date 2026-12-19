@@ -17,6 +17,8 @@ services:
       - npm_certs:/etc/letsencrypt
     networks:
       - local_network
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
   adguard:
     image: adguard/adguardhome:latest
     container_name: adguardhome

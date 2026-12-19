@@ -5,11 +5,15 @@ services:
     restart: unless-stopped
     network_mode: host
     stop_grace_period: 60s
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
     environment:
       - TZ=America/Lima
     volumes:
       - ha_config:/config
       - /etc/localtime:/etc/localtime:ro
+      - /run/dbus:/run/dbus:ro
 
 volumes:
   ha_config:

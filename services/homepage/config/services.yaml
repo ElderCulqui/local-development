@@ -59,6 +59,16 @@
               label: Estado
             - field: version
               label: Versión
+    - Home Assistant:
+        icon: home-assistant.png
+        href: http://homeassistant.homelab
+        description: Domótica
+        server: local
+        container: homeassistant
+        widget:
+          type: homeassistant
+          url: http://172.18.0.1:8123
+          key: "{{HOMEPAGE_VAR_HA_TOKEN}}"
 
 - Aplicaciones:
     - mi-dinero:
