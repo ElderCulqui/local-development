@@ -51,3 +51,5 @@ Thumbs.db
 .env
 
 .vscode/
+services/frigate/config/
+services/mosquitto/config/

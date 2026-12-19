@@ -1,0 +1,37 @@
+services:
+  frigate:
+    image: ghcr.io/blakeblackshear/frigate:0.18.4-tensorrt
+    container_name: frigate
+    restart: unless-stopped
+    stop_grace_period: 30s
+    shm_size: "512mb"
+    networks:
+      - local_network
+    ports:
+      - "127.0.0.1:5000:5000"
+      - "127.0.0.1:8554:8554"
+    volumes:
+      - ./config:/config
+      - /mnt/data/frigate:/media/frigate
+      - /etc/localtime:/etc/localtime:ro
+      - type: tmpfs
+        target: /tmp/cache
+        tmpfs:
+          size: 1000000000
+    environment:
+      - TZ=America/Lima
+    ulimits:
+      nofile:
+        soft: 65535
+        hard: 65535
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+networks:
+  local_network:
+    external: true
