@@ -53,3 +53,5 @@ Thumbs.db
 .vscode/
 services/frigate/config/
 services/mosquitto/config/
+
+services/opencode/config/service.json
