@@ -1,7 +1,7 @@
 - Infraestructura:
     - Nginx Proxy Manager:
         icon: nginx-proxy-manager.png
-        href: http://npm.homelab
+        href: http://nginx-proxy.homelab
         description: Proxy inverso y certificados
         server: local
         container: local_proxy
@@ -69,6 +69,12 @@
           type: homeassistant
           url: http://172.18.0.1:8123
           key: "{{HOMEPAGE_VAR_HA_TOKEN}}"
+    - OpenCode:
+        icon: opencode.png
+        href: http://opencode.homelab
+        description: Agente de coding (servidor web)
+        server: local
+        container: opencode
 
 - Aplicaciones:
     - mi-dinero:
